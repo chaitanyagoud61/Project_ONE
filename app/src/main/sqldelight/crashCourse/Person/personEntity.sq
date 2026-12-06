@@ -1,0 +1,18 @@
+CREATE TABLE personEntity (
+id INTEGER NOT NULL PRIMARY KEY,
+firstName Text NOT NULL,
+lastName Text NOT NULL
+);
+
+insertPerson:
+INSERT OR REPLACE INTO personEntity(firstName,lastName) VALUES (:firstName,:lastName);
+
+lastInsertedId:
+SELECT last_insert_rowid();
+
+getPersonDetails:
+SELECT * FROM personEntity;
+
+deleteOnePerson:
+DELETE FROM personEntity WHERE  id= :id;
+
