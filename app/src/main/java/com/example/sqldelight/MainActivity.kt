@@ -12,6 +12,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
+/*
+yglhljhkhjl
+        jgkj*/
 
         Log.d("TAG","ANDROID_SQLDELIGHT_APP")
         Log.d("TAG","ANDROID_SQLDELIGHT_APP")
