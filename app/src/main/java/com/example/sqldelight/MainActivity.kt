@@ -13,7 +13,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 
-        Log.ERROR()
+        Log.d("TAG","ANDROID_SQLDELIGHT_APP")
 
 
     }
