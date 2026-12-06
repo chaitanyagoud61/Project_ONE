@@ -15,6 +15,11 @@ class MainActivity : AppCompatActivity() {
 /*
 yglhljhkhjl
         jgkj*/
+
+        Log.d("TAG","ANDROID_SQLDELIGHT_APP")
+        Log.d("TAG","ANDROID_SQLDELIGHT_APP")
+
+
     }
 
     override fun onStart() {
