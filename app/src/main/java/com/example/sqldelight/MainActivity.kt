@@ -14,6 +14,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         Log.d("TAG","ANDROID_SQLDELIGHT_APP")
+        Log.d("TAG","ANDROID_SQLDELIGHT_APP")
 
 
     }
