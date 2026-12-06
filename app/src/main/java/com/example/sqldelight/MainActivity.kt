@@ -12,8 +12,9 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-
-
+/*
+yglhljhkhjl
+        jgkj*/
     }
 
     override fun onStart() {
